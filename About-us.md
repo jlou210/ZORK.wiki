@@ -2,7 +2,3 @@
 
 Hello! We are a team of four students who love to make others smile. Our goal in this project is to help everyone remember that TV Shows will always be something to look back upon. We hope that with ZORK: Childhood Recollections, you will recall how the good old days were and forget a bit about your current problems.
 
-_____
-
-**THE TEAM**
-
