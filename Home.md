@@ -4,6 +4,12 @@ Well, escape your current reality and relive your childhood with **ZORK: Childho
 
 Travel through 5 different worlds and explore childhood! Meet Dora, joke around with Arthur, or play with Max and Ruby, the possibilities are _(almost)_ endless!
 
+***
+
+For more information on ZORK: Childhood Recollection, feel free to visit the other pages on this wiki.
+1. [Click here for a detailed Map](https://github.com/jlou210/ZORK/wiki/The-World)
+2. 
+
 __________________________________________________________________________________________________________________________
 
 In ZORK: Childhood Recollection, you play as none other than...yourself! This game is another ZORK remake. The decisions you make will affect your success.
@@ -22,7 +28,3 @@ ZORK III: The Dungeon Master
 
 ![](https://upload.wikimedia.org/wikipedia/en/thumb/4/41/Zork_III_box_art.jpg/220px-Zork_III_box_art.jpg)
 
-***
-
-For more information on ZORK: Childhood Recollection, feel free to visit the other pages on this wiki.
-[Click here for a detailed Map](https://github.com/jlou210/ZORK/wiki/The-World)
