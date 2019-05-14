@@ -6,5 +6,23 @@ Travel through 5 different worlds and explore childhood! Meet Dora, joke around 
 
 __________________________________________________________________________________________________________________________
 
+In ZORK: Childhood Recollection, you play as none other than...yourself! This game is another ZORK remake. The decisions you make will affect your success.
+
+**Previous installations of ZORK:**
+
+ZORK I: The Great Underworld Empire
+
+![ZORK I: The Great Underworld Empire](https://upload.wikimedia.org/wikipedia/en/thumb/a/ac/Zork_I_box_art.jpg/220px-Zork_I_box_art.jpg)
+
+ZORK II: The Wizard of Frobozz
+
+![](https://upload.wikimedia.org/wikipedia/en/thumb/5/56/Zork_II_box_art.jpg/220px-Zork_II_box_art.jpg)
+
+ZORK III: The Dungeon Master
+
+![](https://upload.wikimedia.org/wikipedia/en/thumb/4/41/Zork_III_box_art.jpg/220px-Zork_III_box_art.jpg)
+
+***
+
 For more information on ZORK: Childhood Recollection, feel free to visit the other pages on this wiki.
 [Click here for a detailed Map](https://github.com/jlou210/ZORK/wiki/The-World)
