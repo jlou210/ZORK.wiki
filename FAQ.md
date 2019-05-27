@@ -16,3 +16,18 @@ The ultimate goal of the game is to collect all the trophies and unlock the fina
 **4. What if I want to save the game?**
 
 Too bad so sad, there is currently no save feature in this game. We are working on it. :)
+
+
+**5. How can I contact the creators of the game so that I can roast them?**
+
+You can roast the creators by sending an email to: echow@bayviewglen.ca. If you want to send actual feedback on improving the game, you can send an email to: jlou@bayviewglen.ca.
+
+
+**6. I'm stuck. I can't get past a certain point. heLP!**
+
+Browse through the wiki and you may find the answer you're looking for. Check the guide page if you want.
+
+
+**7. I think I found a bug. What do I do?**
+
+Report bugs to the wiki staff and if it is a new one, they will send an email to the creators. Apologies if there are bugs in the game.
