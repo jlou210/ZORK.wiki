@@ -36,3 +36,13 @@ Report bugs to the wiki staff and if it is a new one, they will send an email to
 **8. Can you kill things in this game?**
 
 If you want to kill things, you're in the wrong place. This is _kid friendly_. Unless you want to kill your soul: this is the best place for that!
+
+
+**9. How long did it take to make this game?**
+
+Too long.
+
+
+**10. Does anybody read the wiki?**
+
+Not really.
