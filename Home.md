@@ -12,7 +12,7 @@ For more information on ZORK: Childhood Recollection, feel free to visit the oth
 2. [Frequently Asked Questions](https://github.com/jlou210/ZORK/wiki/FAQ)
 3. [Getting Started: Basic Introduction](https://github.com/jlou210/ZORK/wiki/Getting-Started:-Basic-Introduction)
 4. [Known Bugs](https://github.com/jlou210/ZORK/wiki/Known-Bugs)
-5. [Map of the Game](https://github.com/jlou210/ZORK/wiki/Map-of-the-World)
+5. [Map of the Game](https://github.com/jlou210/ZORK/wiki/Map-of-the-Game)
 6. [The Worlds](https://github.com/jlou210/ZORK/wiki/The-Worlds)
 
 
