@@ -47,3 +47,6 @@ Too long.
 
 Not really.
 
+**11. Can I save my game progress?**
+
+No you can't. This is a hardcore game. 
