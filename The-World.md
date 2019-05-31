@@ -14,7 +14,7 @@ There are 4 main worlds in ZORK: Childhood Recollections:
 
 **4. Max and Ruby**
 
-![](https://i.ytimg.com/sh/tt6eMU-xbCgN7KIelugPAg/market.jpg)
+![](https://www.eyeoncanada.ca/media/uploads/projects/3205/mar_108a_still4.jpg)
 
 There is also the final secret world: Mickey Mouse Club House.
 
