@@ -1,1 +1,1 @@
-hi
+In Zork: Childhood Recollections, you (the player), will be able to travelling between different TV show universes, eat and use items, as well as speaking with some of the most iconic characters to ever grace our T.V.'s, such as the legend himself, Arthur Timothy Read and the screen queen, Dora Márquez.  
