@@ -31,3 +31,8 @@ Browse through the wiki and you may find the answer you're looking for. Check th
 **7. I think I found a bug. What do I do?**
 
 Report bugs to the wiki staff and if it is a new one, they will send an email to the creators. Apologies if there are bugs in the game.
+
+
+**8. Can you kill things in this game?**
+
+If you want to kill things, you're in the wrong place. This is _kid friendly_. Unless you want to kill your soul: this is the best place for that!
