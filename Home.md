@@ -8,7 +8,7 @@ Travel through 5 different worlds and explore childhood! Meet Dora, joke around 
 
 For more information on ZORK: Childhood Recollection, feel free to visit the other pages on this wiki.
 1. [About us](https://github.com/jlou210/ZORK/wiki/About-us)
-2. [Game](https://github.com/jlou210/ZORK/wiki/Game) 
+2. [Game Info](https://github.com/jlou210/ZORK/wiki/Game-Info) 
 2. [Frequently Asked Questions](https://github.com/jlou210/ZORK/wiki/FAQ)
 3. [Getting Started: Basic Introduction](https://github.com/jlou210/ZORK/wiki/Getting-Started:-Basic-Introduction)
 4. [Known Bugs](https://github.com/jlou210/ZORK/wiki/Known-Bugs)
