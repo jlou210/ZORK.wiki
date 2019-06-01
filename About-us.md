@@ -10,6 +10,5 @@ Brianna:
 
 Erica:
 
-Julia:
-
+Julia: The leader and debugger of the team. Leadership was definitely something I took away from this project. I also learned about how important time management and planning is.
 
