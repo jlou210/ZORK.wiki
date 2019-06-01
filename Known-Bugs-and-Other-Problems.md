@@ -2,4 +2,4 @@
 
 So far literally the entire parser class. So...yeah! But specifically...
 
-**Problem #1:** A bunch of null pointer exceptions thrown having to do with lines 250-252 (which are null) in the Inventory class. The cause is unknown, but when objects are instantiated they don't genuinely instantiate, therefore resulting in null. 
+**Problem #1:** A bunch of null pointer exceptions thrown having to do with lines 250-252 (which are null) in the Inventory class. The cause is unknown, but when objects are instantiated they don't genuinely instantiate, therefore resulting in null. This causes red code to appear in the console, which can be very alarming to new players to the game. Veteran players will know that these red lines are what make ZORK: Childhood Recollections a unique gaming experience.
