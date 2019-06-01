@@ -1,5 +1,5 @@
 1. Hopefully our game doesn't crash as soon as we run it. 
- > It does
+ > It does 🗡 
 
 2. Use the debugger and figure out why exactly the null pointer exception is happening
 
