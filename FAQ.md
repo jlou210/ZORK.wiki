@@ -50,3 +50,7 @@ Not really.
 **11. Can I save my game progress?**
 
 No you can't. This is a hardcore game. 
+
+**12. Why is this game practically dysfunctional?**
+
+It's not dysfunctional. If you can't appreciate this game, then you're looking in the wrong genre. This is an exploration game. So walk.
