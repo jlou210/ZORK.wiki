@@ -4,7 +4,7 @@
 
 Below are the roles we played, the lessons we learned, and the personal journeys we went on in the creation of this game. 
 
-Ambihai:
+Ambihai: As I played various roles in the creation of our game, patience was definitely something I took away from this project. I learned about time management and organization just like Julia and learned so much more about HashMaps at the same time!
 
 Brianna:
 
